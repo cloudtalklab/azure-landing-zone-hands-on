@@ -4,7 +4,7 @@ Cloud Talk Lab, Episode 7: Azure Landing Zone Hands-On, a governed foundation in
 
 **Based on the article by Eric Lucas: https://www.linkedin.com/pulse/azure-landing-zone-hands-eric-lucas-icwfc**
 
-Video: https://youtu.be/FLWDPOg1Qms
+Video: https://youtu.be/LzOKHu_fNx4
 
 ## What an Azure Landing Zone is
 
